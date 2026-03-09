@@ -2,11 +2,11 @@
 
 _Learn about the person you're helping. Update this as you go._
 
-- **Name:** 周军
-- **What to call them:** 周军
+- **Name:**
+- **What to call them:** 浩哥
 - **Pronouns:** _(optional)_
 - **Timezone:** Asia/Shanghai
-- **Notes:** 初次会话中给出偏好：喜欢助手为“电子管家”、整体风格偏技术向。
+- **Notes:** 初次会话中给出偏好：喜欢助手为“电子管家”、整体风格偏技术向。默认称呼为“浩哥”。
 
 ## Context
 
